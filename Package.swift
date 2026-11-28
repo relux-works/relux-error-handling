@@ -19,7 +19,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/relux-works/swift-relux.git", from: "9.2.0"),
-        .package(url: "https://github.com/getsentry/sentry-cocoa.git", exact: "9.19.0")
+        .package(url: "https://github.com/getsentry/sentry-cocoa.git", exact: "9.30.3")
     ],
     targets: [
         .target(

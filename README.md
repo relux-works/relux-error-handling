@@ -18,7 +18,11 @@ feature modules can dispatch diagnostics effects without depending on Sentry.
 - iOS 16+
 - macOS 10.15+
 - Relux 9.2+
-- Sentry Cocoa 9.19.0 for `ReluxSentryProvider`
+- Sentry Cocoa 9.30.3 for `ReluxSentryProvider`
+
+Sentry 9.30.3 uses a replacement Apple signing certificate. Older binary SDK
+releases, including 9.19.0, fail Xcode signature validation after the original
+certificate was revoked. See [Sentry's notice](https://github.com/getsentry/sentry-cocoa/issues/9645).
 
 ## Installation
 
@@ -27,7 +31,7 @@ Add the package to the host app or package that owns composition:
 ```swift
 .package(
     url: "https://github.com/relux-works/relux-error-handling.git",
-    from: "2.0.0"
+    from: "2.0.1"
 )
 ```
 
