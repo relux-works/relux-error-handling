@@ -1,5 +1,12 @@
 # Release Notes
 
+## 2.0.1
+
+- Updated Sentry Cocoa from 9.19.0 to the stable 9.30.3 release, signed with a
+  replacement Apple certificate, to restore Xcode builds and archives after
+  Sentry revoked its previous certificate.
+- Kept the error-handling and provider APIs unchanged.
+
 ## 2.0.0
 
 - Changed `ErrorHandling.Business.Effect.identifyClient(accountId:)` from
